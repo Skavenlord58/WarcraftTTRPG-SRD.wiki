@@ -9,7 +9,7 @@
 Human  
 Dwarf  
 Gnome  
-Night Elf 
+Night Elf  
 High Elf  
 Draenei  
 Worgen  
