@@ -29,15 +29,39 @@ After all the points are spent, apply any racial modifiers the character might h
 | 15 | 9 |
 
 ## 3) Choose a Race
-Pick a race, applying any modifiers to your ability scores and any other racial traits.
-Each race lists the languages a character of that race automatically knows.
-Usually all Alliance races speak fluent Common and crude Orcish and Horde races speak fluent Orcish and crude Common.
+Pick a race, applying any modifiers to your ability scores and any other racial traits.  
+Each race lists the languages a character of that race automatically knows.  
+Usually all Alliance races speak fluent Common and crude Orcish and Horde races speak fluent Orcish and crude Common.  
+
+**Table: Race and Ability Score Bonuses**
+| Race | Bonus |
+| ----- | ------ |
+|WIP|WIP|
 
 ## 4) Choose a Class
+A character’s class represents a profession, such as warrior or mage.  
+If this is a new character, he or she starts at 1st level in this chosen class.  
+As the character gains experience points (EXP) for defeating monsters, he goes up in level, granting him new powers and abilities.  
+
+If your character is a spellcaster that prepares spells (such as a mage) you will need to determine the spells your character starts with.  
+Consult your GM to determine this list.
 
 ## 5) Determine Starting Hit Points and Mana Pool
+WIP
 
 ## 6) Get Equipped
+Each new character begins the game with equipment determined by his class or background.  
+This gear helps your character survive while adventuring.  
+Usually you cannot use this starting money to buy magic items without the consent of your GM.  
+
+The armor or other protective devices you purchase may affect his starting Armor Class (AC), so once you have purchased armor or other protective devices you can determine your Armor Class (AC).
+
+If you are creating a character or creature at a level other than 1st you should consult your GM for how starting wealth and equipment are being handled. The following is offered as a guideline: start with normal starting equipment and gold according to this table.
+
+Table: Starting Wealth by Level
+| Level | Wealth |
+| ----- | ------ |
+|WIP|WIP|
 
 ## 7) Determine Saving Throws, Initiative, and Attack Values
 Determine all of the character’s other mechanical details, such as his or her saving throws, initiative modifier, and attack values. All of these numbers are determined by the decisions made in previous steps, usually determined by your class choice.
