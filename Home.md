@@ -2,7 +2,7 @@
 
 ## Basics
 [[Character Creation Outline]]  
-[Ability Scores](/)  
+[[Ability Scores]]  
 
 ## Races
 ### Alliance
