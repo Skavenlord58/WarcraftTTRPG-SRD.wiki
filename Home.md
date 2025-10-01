@@ -1,7 +1,7 @@
 # Warcraft TTRPG SRD Wiki
 
 ## Basics
-[Character Creation Outline](/)  
+[[Character Creation Outline]]  
 [Ability Scores](/)  
 
 ## Races
