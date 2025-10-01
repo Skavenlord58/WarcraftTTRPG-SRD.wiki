@@ -1,1 +1,46 @@
-.
+# Character Creation Outline
+## 1) Get a Character Sheet
+For Offline play - Character sheets for printing are available in this repo in the `/media/` folder.
+
+For Online play - character sheets are provided digitally in the VTT solution.
+
+## 2) Determine Ability Scores
+Start by generating your character’s ability scores. These six scores determine your character’s most basic attributes and are used to decide a wide variety of details and statistics. There are several methods to choose from for generating these scores so consult your GM to determine which method he is using.
+
+**Classic**: The classic array provides a fixed set of scores (15, 14, 13, 12, 10, 8), that have to be assigned to ability scores, offering a more balanced and predictable distribution. Oftentimes used for a quick character creation.
+
+**Standard**: Roll 4d6, discard the lowest die result, and add the three remaining results together. Record this total and repeat the process until six numbers are generated. Assign these totals to your ability scores as you see fit. This method is a more random than Classic and tends to create characters with above-average ability scores.
+
+**Point-buy**: Each character receives 27 points to spend on increasing his basic attributes. No score can be reduced below 8 or raised above 15 using this method.
+See the "Ability Score Costs" table for the costs of each score.
+
+After all the points are spent, apply any racial modifiers the character might have.
+
+**Table: Ability Score Costs**
+| Score | Points |
+| ----- | ------ |
+| 8 | 0 |
+| 9 | 1 |
+| 10 | 2 |
+| 11 | 3 |
+| 12 | 4 |
+| 13 | 5 |
+| 14 | 7 |
+| 15 | 9 |
+
+## 3) Choose a Race
+Pick a race, applying any modifiers to your ability scores and any other racial traits.
+Each race lists the languages a character of that race automatically knows.
+Usually all Alliance races speak fluent Common and crude Orcish and Horde races speak fluent Orcish and crude Common.
+
+## 4) Choose a Class
+
+## 5) Determine Starting Hit Points and Mana Pool
+
+## 6) Get Equipped
+
+## 7) Determine Saving Throws, Initiative, and Attack Values
+Determine all of the character’s other mechanical details, such as his or her saving throws, initiative modifier, and attack values. All of these numbers are determined by the decisions made in previous steps, usually determined by your class choice.
+
+## 8) Description & Personality
+Choose or make up a name for your character (or generate one randomly!), choose a Background, determine his or her age, alignment, and physical appearance (such as height, weight, eye and hair color etc). It is helpful to think of a few unique personality traits as well, to help you play the character during the game.
