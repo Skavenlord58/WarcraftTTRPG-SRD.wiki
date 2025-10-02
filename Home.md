@@ -9,8 +9,8 @@
 [Human](Races#Human)  
 [Dwarf](Races#Dwarf)  
 [Gnome](Races#Gnome)  
-[Night Elf](Races#Night Elf)  
-[High Elf](Races#High Elf)  
+[Night Elf](Races#Night-Elf)  
+[High Elf](Races#High-Elf)  
 [Draenei](Races#Draenei)  
 [Worgen](Races#Worgen)  
 
@@ -20,7 +20,7 @@
 [Tauren](Races#Tauren)  
 [Goblin](Races#Goblin)  
 [Forsaken](Races#Forsaken)  
-[Blood Elf](Races#Blood Elf)  
+[Blood Elf](Races#Blood-Elf)  
 
 ### Neutral
 [Pandaren](Races#Pandaren)  
