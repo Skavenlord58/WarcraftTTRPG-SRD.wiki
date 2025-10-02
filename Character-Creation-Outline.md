@@ -33,10 +33,25 @@ Pick a race, applying any modifiers to your ability scores and any other racial 
 Each race lists the languages a character of that race automatically knows.  
 Usually all Alliance races speak fluent Common and crude Orcish and Horde races speak fluent Orcish and crude Common.  
 
-**Table: Race and Ability Score Bonuses**
-| Race | Bonus |
-| ----- | ------ |
-|WIP|WIP|
+**Table: Race and Ability Score Modifiers**
+
+| Race | **Strength** | **Agility** | **Stamina** | **Intellect** | **Spirit** | **Charisma** |
+| ----- | :---: | :---: | :---: | :---: | :---: | :---: |
+|Human| +1 | 0 | +1 | +1 | +1 | +1 |
+|Dwarf| Wildhammer +1<br>Dark Iron +2 | +0 | +2 | 0 | +1 | 0 |
+|Gnome| -1 | +2 | +1 | +2 | +1 | 0 |
+|Night Elf| 0 | +2 | 0 | 0 | +1 | +1 |
+|High Elf| 0 | +2 | 0 | +2 | 0 | +2 |
+|Draenei| +2 | 0 | 0 | +1 | +1 | 0 |
+|Worgen| +1 | +2 | +1 | 0 | 0 | 0 |
+|Orc| +2 | +1 | +1 | +1 | +1 | +1 |
+|Troll| Darkspear +1<br>Zandalari +2 | Darkspear +1<br>Farraki +2 | +1 | -1<br>Darkspear +1 | +1 | +1 |
+|Tauren| +2 | -1 | +1 | +1 | +1 | +2 |
+|Goblin| -1 | +2 | 0 | +2 | 0 | +1 |
+|Forsaken| +1 | +1 | +1 | 0 | +1 | 0 |
+|Blood Elf| 0 | +2 | 0 | +2 | 0 | +2 |
+|Pandaren| +2 | -1 | +2 | 0 | +1 | +2 |
+|Naga| 0 | +2 | 0 | +2 | +2 | -1 |
 
 ## 4) Choose a Class
 A character’s class represents a profession, such as warrior or mage.  
