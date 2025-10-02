@@ -69,10 +69,10 @@ To determine hit points for levels beyond 1st, roll the dice indicated by its Hi
 **Table: Hit Die by Class**
 | Class | **Hit Dice** | **Hit Points** |
 | ----- | :---: | :---: |
+|**Core Classes**|--|--|
 |Druid|1d8|8 + STA mod|
 |Hunter|1d10|10 + STA mod|
 |Mage|1d6|6 + STA mod|
-|Monk|1d8|8 + STA mod|
 |Paladin|1d10|10 + STA mod|
 |Priest|1d8|8 + STA mod|
 |Rogue|1d8|8 + STA mod|
@@ -80,9 +80,13 @@ To determine hit points for levels beyond 1st, roll the dice indicated by its Hi
 |Tinker|1d8|8 + STA mod|
 |Warlock|1d6|6 + STA mod|
 |Warrior|1d10|10 + STA mod|
+|**Hero Classes**|--|--|
 |Blademaster|1d8|8 + STA mod|
 |Death Knight|1d10|10 + STA mod|
 |Demon Hunter|1d8| 8 + STA mod|
+|Monk|1d8|8 + STA mod|
+|Spellblade|1d8|8 + STA mod|
+|Shadow Hunter|1d10|10 + STA mod|
 
 ## 6) Get Equipped
 Each new character begins the game with equipment determined by his class or background.  
