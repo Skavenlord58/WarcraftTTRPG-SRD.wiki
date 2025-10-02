@@ -7,24 +7,24 @@
 ## [[Races]]
 ### Alliance
 [Human](Races#Human)  
-Dwarf  
-Gnome  
-Night Elf  
-High Elf  
-Draenei  
-Worgen  
+[Dwarf](Races#Dwarf)  
+[Gnome](Races#Gnome)  
+[Night Elf](Races#Night Elf)  
+[High Elf](Races#High Elf)  
+[Draenei](Races#Draenei)  
+[Worgen](Races#Worgen)  
 
 ### Horde
-Orc  
-Troll  
-Tauren  
-Goblin  
-Forsaken  
-Blood Elf  
+[Orc](Races#Orc)  
+[Troll](Races#Troll)  
+[Tauren](Races#Tauren)  
+[Goblin](Races#Goblin)  
+[Forsaken](Races#Forsaken)  
+[Blood Elf](Races#Blood Elf)  
 
 ### Neutral
-Pandaren  
-Naga  
+[Pandaren](Races#Pandaren)  
+[Naga](Races#Naga)  
 
 ## Classes
 ### Core Classes
