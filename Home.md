@@ -6,7 +6,7 @@
 
 ## [[Races]]
 ### Alliance
-[Human](/WarcraftTTRPG-SRD/wiki/Races#Human)  
+[Human](Races#Human)  
 Dwarf  
 Gnome  
 Night Elf  
