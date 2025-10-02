@@ -4,9 +4,9 @@
 [[Character Creation Outline]]  
 [[Ability Scores]]  
 
-## Races
+## [[Races]]
 ### Alliance
-Human  
+[Human](/races#Human)  
 Dwarf  
 Gnome  
 Night Elf  
