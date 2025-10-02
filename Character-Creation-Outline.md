@@ -62,7 +62,27 @@ If your character is a spellcaster that prepares spells (such as a mage) you wil
 Consult your GM to determine this list.
 
 ## 5) Determine Starting Hit Points and Mana Pool
-WIP
+A character starts with maximum hit points at 1st level (the maximum number on its Hit Die) or if its first Hit Die roll is for a character class level.
+
+To determine hit points for levels beyond 1st, roll the dice indicated by its Hit Dice.
+
+**Table: Hit Die by Class**
+| Class | **Hit Dice** | **Hit Points** |
+| ----- | :---: | :---: |
+|Druid|1d8|8 + STA mod|
+|Hunter|1d10|10 + STA mod|
+|Mage|1d6|6 + STA mod|
+|Monk|1d8|8 + STA mod|
+|Paladin|1d10|10 + STA mod|
+|Priest|1d8|8 + STA mod|
+|Rogue|1d8|8 + STA mod|
+|Shaman|1d8|8 + STA mod|
+|Tinker|1d8|8 + STA mod|
+|Warlock|1d6|6 + STA mod|
+|Warrior|1d10|10 + STA mod|
+|Blademaster|1d8|8 + STA mod|
+|Death Knight|1d10|10 + STA mod|
+|Demon Hunter|1d8| 8 + STA mod|
 
 ## 6) Get Equipped
 Each new character begins the game with equipment determined by his class or background.  
