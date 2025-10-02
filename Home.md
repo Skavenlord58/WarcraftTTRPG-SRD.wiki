@@ -28,24 +28,25 @@
 
 ## Classes
 ### [[Core Classes]]
-Druid  
-Hunter  
-Mage  
-Paladin  
-Priest  
-Rogue  
-Shaman  
-Tinker  
-Warlock  
-Warrior  
+[Druid](Core-Classes#Druid)  
+[Hunter](Core-Classes#Hunter)  
+[Mage](Core-Classes#Mage)  
+[Paladin](Core-Classes#Paladin)  
+[Priest](Core-Classes#Priest)  
+[Rogue](Core-Classes#Rogue)  
+[Shaman](Core-Classes#Shaman)  
+[Tinker](Core-Classes#Tinker)  
+[Warlock](Core-Classes#Warlock)  
+[Warrior](Core-Classes#Warrior)  
 
 ### [[Hero Classes]]
-Blademaster  
-Death Knight  
-Demon Hunter  
-Monk  
-Spellblade  
-Shadow Hunter  
+**This section is still WIP**  
+[Blademaster](Hero-Classes#Blademaster)  
+[Death Knight](Hero-Classes#Death-Knight)  
+[Demon Hunter](Hero-Classes#Demon-Hunter)  
+[Monk](Hero-Classes#Monk)  
+[Spellblade](Hero-Classes#Spellblade)  
+[Shadow Hunter](Hero-Classes#Shadow-Hunter)  
 
 ## Spells
 [Spell list by class](Spells)  
