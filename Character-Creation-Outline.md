@@ -88,6 +88,11 @@ To determine hit points for levels beyond 1st, roll the dice indicated by its Hi
 |Spellblade|1d8|8 + STA mod|
 |Shadow Hunter|1d10|10 + STA mod|
 
+**Table: Back-conversion of DnD levels to WoW levels**
+| DnD Level | 0 | 1 | 2 | 3 | 4 |  5  | 6  | 7  | 8  | 9 |  10  | 11 |  12 |  13 |  14 |  15 |  16 |  17 |  18  | 19  | 20 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| WoW Level | 1 | 3 | 6 | 9 | 12 | 15 | 18 | 21 | 24 | 27 | 30 | 33 | 36 | 39 | 42 | 45 | 48 | 51 | 54 | 57 | 60 |
+
 ## 6) Get Equipped
 Each new character begins the game with equipment determined by his class or background.  
 This gear helps your character survive while adventuring.  
