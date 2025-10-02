@@ -1,0 +1,10 @@
+# Druid  
+# Hunter  
+# Mage  
+# Paladin  
+# Priest  
+# Rogue  
+# Shaman  
+# Tinker  
+# Warlock  
+# Warrior 
