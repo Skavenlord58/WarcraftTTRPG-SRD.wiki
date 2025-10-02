@@ -27,7 +27,7 @@
 [Naga](Races#Naga)  
 
 ## Classes
-### Core Classes
+### [[Core Classes]]
 Druid  
 Hunter  
 Mage  
@@ -39,7 +39,7 @@ Tinker
 Warlock  
 Warrior  
 
-### Hero Classes
+### [[Hero Classes]]
 Blademaster  
 Death Knight  
 Demon Hunter  
@@ -48,10 +48,10 @@ Spellblade
 Shadow Hunter  
 
 ## Spells
-Spell list by class  
+[Spell list by class](Spells)  
 
 ## Talents (Feats)
-Talent list by class  
+[Talent list by class](Talents)  
 
 ## Equipment
 
