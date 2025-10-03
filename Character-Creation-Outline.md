@@ -39,17 +39,17 @@ Usually all Alliance races speak fluent Common and crude Orcish and Horde races 
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 |Human| 0 | 0 | 0 | 0 | 0 | 0 |
 |Dwarf| 0 | 0 | 0 | 0 | 0 | 0 |
-|Dwarf<br>(Wildhammer)|  0 | 0 | 0 | 0 | 0 | 0 |
-|Dwarf<br>(Dark Iron)| 0 | 0 | 0 | 0 | 0 | 0 |
+|Dwarf (Wildhammer)|  0 | 0 | 0 | 0 | 0 | 0 |
+|Dwarf (Dark Iron)| 0 | 0 | 0 | 0 | 0 | 0 |
 |Gnome| 0 | 0 | 0 | 0 | 0 | 0 |
 |Night Elf| 0 | 0 | 0 | 0 | 0 | 0 |
 |High Elf| 0 | 0 | 0 | 0 | 0 | 0 |
 |Draenei| 0 | 0 | 0 | 0 | 0 | 0 |
 |Worgen| 0 | 0 | 0 | 0 | 0 | 0 |
 |Orc| 0 | 0 | 0 | 0 | 0 | 0 |
-|Troll<br>(Darkspear)| 0 | 0 | 0 | 0 | 0 | 0 |
-|Troll<br>(Farraki)| 0 | 0 | 0 | 0 | 0 | 0 |
-|Troll<br>(Zandalari)| 0 | 0 | 0 | 0 | 0 | 0 |
+|Troll (Darkspear)| 0 | 0 | 0 | 0 | 0 | 0 |
+|Troll (Farraki)| 0 | 0 | 0 | 0 | 0 | 0 |
+|Troll (Zandalari)| 0 | 0 | 0 | 0 | 0 | 0 |
 |Tauren| 0 | 0 | 0 | 0 | 0 | 0 |
 |Goblin| 0 | 0 | 0 | 0 | 0 | 0 |
 |Forsaken| 0 | 0 | 0 | 0 | 0 | 0 |
