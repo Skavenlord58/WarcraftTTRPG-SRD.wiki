@@ -10,6 +10,7 @@
 # Dwarf  
 
 ## Racials
+_All Dwarves_:  
 **Gun Specialisation:** Dwarves have increased proficiency with guns (+1 to attack rolls per 10 character levels).  
 **Frost Resistance:** Dwarves take 25% less frost damage and gain advantage on saves against freezing solid.  
 **Curse of Flesh:** Dwarves have resistance to poison and petrification.  
@@ -40,34 +41,36 @@ _Dark Iron_:
 # Night Elf  
 
 ## Racials
-**Quickness:**  
-**Wisp Spirit:**  
+**Quickness:** Night elves gain advantage on all AGI checks.  
+**Wisp Spirit:** When fighting outside in the nature, their base speed increases to 75ft.  
 **Nature Resistance:** Night elves take 25% less damage from nature damage.  
-**Shadowmeld:**  
+**Shadowmeld:** When night elves are in dim or dark light, they gain advantage on AGI (Stealth) checks.    
 
 # High Elf  
 
 ## Racials
-**Quickness:**  
-**Arcane Affinity:**  
-**Arcane Resistance:** High elves take 25% less damage from arcane damage.  
-**Leyline Sense:**  
+**Arcane Accuity:** High-elves gain +1 bonus to their spell's attack rolls and spell save DC.  
+**Arcane Affinity:** High-elves deal 25% more damage with arcane spells.  
+**Arcane Resistance:** High-elves take 25% less damage from arcane damage.  
+**Leyline Sense:** High-elves have heightened senses of everything arcane. High-elves can cast the "Detect Magic" cantrip, even when it's not learned and have advantage on all Knowledge (Arcana) checks. Also high-elves have increased combat Mana per Turn by 1 when close to a leyline. 
 
 # Draenei  
 
 ## Racials
-**Gift of the Naaru:**  
-**Unbroken:**  
-**Heroic Presence:**  
+**Gift of the Naaru:** Once per short rest, the Draenei can channel holy energy through a target dealing (1d4 + SPI mod) healing or damage.  
+**Unbroken:** Draenei take 25% less damage from fel damage and have advantage on all saves against fel spells.  
+**Heroic Presence:** All allies within 30ft of the Draenei have a +1 bonus to attack rolls. This effect does not stack.  
 **Shadow Resistance:** Draenei take 25% less damage from shadow damage.
 
 # Worgen  
+
 ## Racials
-**Two Forms:**
-**Sword Specialisation:**  
-**Dagger Specialisation:**  
+**Two Forms:** Worgen can switch their forms when out-of-combat. When in _Human Form_, they gain +2 CHA and +1 SPI, when in _True Form_, they gain +2 STR and +1 AGI. When in _True Form_, Worgen can use their claws (1d4 slashing) or bite (1d6 piercing) to perform an unarmed attack.  
+**Darkflight:** When in _True Form_, Worgen can _Dash_ in combat as a quick action instead of the move action.
+**Sword Specialisation:** Worgen have increased proficiency with 1H and 2H swords (+1 to attack rolls per 10 character levels).  
+**Dagger Specialisation:** Worgen have increased proficiency with daggers (+1 to attack rolls per 10 character levels).  
 **Perception:** Passive Perception increased by +2.  
-**Tenacity:**  
+**Aberration:** Worgen have natural resistance against poisons and curses, and take 25% less shadow damage.   
 
 # Orc  
 *“Lok'tar ogar!”*  
@@ -102,19 +105,36 @@ After conquering Draenor, the Horde invaded the world of Azeroth through the Dar
 # Troll  
 
 ## Racials
-**Regeneration:**  
-**Beast Slaying:**  
-**Bow Specialisation:**  
-**Da Voodoo Shuffle:**  
+_Darkspear:_  
+**Regeneration:** Trolls heal twice as quickly as normal (they heal double the amount of hit points after a rest).  
+**Beast Slaying:** Darkspear trolls have a +1 bonus to attack rolls when fighting Beasts.  
+**Bow Specialisation:** Darkspear trolls have increased proficiency with bows (+1 to attack rolls per 10 character levels).  
+**Da Voodoo Shuffle:** Darkspear trolls gain advantage on all saves against movement-impairing effects.  
+
+_Zandalari:_  
+**Regeneration:** Trolls heal twice as quickly as normal (they heal double the amount of hit points after a rest).  
+**Rapid Healing:** Whenever a Zandalari Troll is a subject of a healing spell, they can roll twice and take the higher result of any roll to gain more hit points.  
+**Ancient Culture:** Zandalari Trolls are blessed by the loa. Every day, the Zandalari can choose a different Loa to be blessed with:  
+ - _Blessed by Shadra, the Spider Loa_: Grants resistance to poison damage and gives advantage on poison saves.
+ - _Blessed by Eraka, the Tiger Loa_: Grants a +2 bonus to attack rolls when fighting smaller opponents.
+ - _Blessed by Gral, the Shark Loa_: Grants underwater breathing.
+ - _Blessed by Torga, the Turtle Loa_: Grants a +2 bonus to AC.
+ - _Blessed by Hakkar, the Soul Flayer_: Grants life-stealing ability. The troll heals for 50% of dealt physical damage. 
+
+_Farraki:_  
+**Regeneration:** Trolls heal twice as quickly as normal (they heal double the amount of hit points after a rest).  
+**Hostile Homeland:** Farraki trolls are immune to fire damage.  
+**Troll Frenzy:** When hurt (not at maximum health), the Farraki Trolls gain +1 bonus to Initiative and gain advantage on all combat saves.  
+**Da Sand Mojo:** Farraki Trolls are not slowed by moving in sand and are not affected by hot temperature or any harsh conditions related to the desert climate.
 
 # Tauren  
 
 ## Racials
-**Endurance:**
-**Cultivation:** +1 to Knowledge: Nature checks.  
+**Endurance:** Tauren gain 1 bonus hit point for every their level.
+**Cultivation:** Tauren gain a +1 bonus to Knowledge (Nature) checks.  
 **Friend of the Nature:** +1 to Animal Handling checks.  
 **Nature Resistance:** Tauren take 25% less damage from nature damage.  
-**War Stomp:**  
+**War Stomp:** Once per short rest, the Tauren can use the _War Stomp_ ability to deal (1d6 + STR mod) damage to any melee target, structure or ground. If ground is targeted, the ground withing 10ft of origin becomes difficult terrain. Every creature in the range must make a DC 15 AGI saving throw, when failed, the creature is knocked prone and is buried in the rubble, requiring a DC 15 STR (Athletics) check as an action to escape.  
 
 # Goblin  
 ## Racials
@@ -127,17 +147,18 @@ After conquering Draenor, the Horde invaded the world of Azeroth through the Dar
   
 ## Racials
 **Shadow Resistance:** Forsaken take 25% less damage from shadow damage.  
-**Cannibalize:**  
+**Cannibalize:** Once per short rest, the Forsaken can consume the corpse of any natural creature. The consuming takes 1 minute and gives the healing benefits of a long rest. After being eaten, the corpse does not provide any other benefit for another cannibalism. 
 **Underwater Breathing:** Forsaken don't need to breathe under water.  
-**Will of the Forsaken:**  
+**Undead Nature:** Forsaken count as Undead for purposes of healing spells and are being dealt double damage from holy damage.  
+**Will of the Forsaken:** Forsaken have advantage against fear effects.  
 
 # Blood Elf  
 
 ## Racials
 **Arcane Affinity:** Blood elves deal 25% more damage with arcane spells.  
 **Arcane Resistance:** Blood elves take 25% less damage from arcane damage.    
-**Arcane Accuity:**  
-**Arcane Torrent:**  
+**Blood Magic:**  
+**Arcane Torrent:** Once per short rest, blood-elves can cast the _Arcane Torrent_ ability. For one turn, an invisible dome encompasses a 10-foot-radius around the caster, creating a damper for any sound traveling into or out of the area. Creatures can pass through the dome normally, but sound does not. Any spell cast, except for spells cast by the caster, in the radius will fail instantly. The caster will regain 1 mana point for every creature caught in the radius. Creatures caught by the initial wave will have to make a DC 15 SPI save, and if failed, will take 1d4 arcane damage.
 
 # Pandaren  
 
