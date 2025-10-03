@@ -30,7 +30,7 @@ After conquering Draenor, the Horde invaded the world of Azeroth through the Dar
 
 ## Racials
 **Hardiness:** Orcs have an advantage on their STA and AGI saving throws.  
-**Axe Specialisation:**
+**Axe Specialisation:**  
 **Command:**  
 **Blood Fury:**  
 
