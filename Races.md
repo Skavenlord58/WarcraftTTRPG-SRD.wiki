@@ -1,19 +1,33 @@
 # Human 
 
 ## Racials
-**Diplomacy:**  
-**Human Spirit:**  
-**Sword Specialisation:**  
-**Mace Specialisation:**  
+**Diplomacy:** Humans gain advantage on any Charisma (Diplomacy) check.  
+**Human Spirit:** Humans may grant themselves advantage on one saving throw per short rest.  
+**Sword Specialisation:** Humans have increased proficiency with 1H and 2H swords (+1 to attack rolls per 10 character levels).  
+**Mace Specialisation:** Humans have increased proficiency with 1H and 2H maces (+1 to attack rolls per 10 character levels).  
 **Perception:** Passive Perception increased by +2.  
 
 # Dwarf  
 
 ## Racials
-**Gun Specialisation:**  
-**Frost resistance:**  
-**Find Treasure:**  
-**Stoneform:**  
+**Gun Specialisation:** Dwarves have increased proficiency with guns (+1 to attack rolls per 10 character levels).  
+**Frost Resistance:** Dwarves have advantage against frost damage and on saves against freezing solid.  
+**Curse of Flesh:** Dwarves have resistance to poison and petrification.
+**Find Treasure:** Dwarves have heightened senses about nearby treasure. They automatically succeed any Perception checks when detecting hidden treasures.  
+
+_Wildhammer_:
+**Bravery:** Wildhammer Dwarves have advantage on all saves against fear.  
+**Mountain Born:** Wildhammer Dwarves are acclimated to high altitude and naturally adapted to cold weather when exploring in the wilds.  
+**Stoneform:** Once per short rest, dwarves can focus themselves to occasionally shrug off injury. When they take damage, they can use their reaction to roll a d12, adding their Stamina modifier to the number rolled, and reduce the damage by that total. If the damage exceeds any ongoing bleed damage they take, they can end the effect as well.  
+
+_Bronzebeard_:
+**Stonecunning:** Whenever you make an Intellect (History) check or Mining checks related to stonework and minerals, you are considered both proficient and as if having Expertise in either History or Mining (choose one).  
+**Stoneform:** Once per short rest, dwarves can focus themselves to occasionally shrug off injury. When they take damage, they can use their reaction to roll a d12, adding their Stamina modifier to the number rolled, and reduce the damage by that total. If the damage exceeds any ongoing bleed damage they take, they can end the effect as well. 
+
+_Dark Iron_:
+**Fire Lord's Favor:** Dark Iron Dwarves are immune to fire damage.  
+**Burning Heart:** Dark Iron Dwarves can cast the Spark cantrip, even when not a magic user.
+**Dungeon Delver:** When underground, Dark Iron Dwarves have their movement speed modified to 60ft.  
 
 # Gnome  
 
@@ -91,15 +105,39 @@ After conquering Draenor, the Horde invaded the world of Azeroth through the Dar
 **Regeneration:**  
 **Beast Slaying:**  
 **Bow Specialisation:**  
-**Da Voodoo Shuffle:**
+**Da Voodoo Shuffle:**  
 
 # Tauren  
 
-# Goblin  
+## Racials
+**Endurance:**
+**Cultivation:** +1 to Knowledge: Nature checks.  
+**Friend of the Nature:** +1 to Animal Handling checks.  
+**Nature Resistance:**  
+**War Stomp:**  
 
-# Forsaken  
+# Goblin  
+## Racials
+**Time Is Money, Friend!**: +2 to Initiative, will gain Initiative on draws.
+**Best Deals Anywhere!**: Anything you purchase costs 10% less, and anything you sell grants you 10% more of its value. Increases Charisma by 2 when bartering.  
+**Better Living Through Chemistry**: Potions have increased effects on Goblins. Beneficial potions brewed by Goblin alchemists have double duration.  
+**Utility Belt On, At All Times:** Goblins have proficiency with Engineering Tools, Alchemist's Kit and advantage on any Intellect checks related to magical items, technological devices and alchemical objects.
+
+# Forsaken
+  
+## Racials
+**Shadow Resistance:**  
+**Cannibalize:**  
+**Underwater Breathing:** Forsaken don't need to breathe under water.  
+**Will of the Forsaken:**  
 
 # Blood Elf  
+
+## Racials
+**Arcane Affinity:**  
+**Arcane Resistance:**    
+**Arcane Accuity:**  
+**Arcane Torrent:**  
 
 # Pandaren  
 
