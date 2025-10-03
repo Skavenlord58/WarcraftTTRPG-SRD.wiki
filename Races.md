@@ -1,16 +1,59 @@
 # Human 
 
+## Racials
+**Diplomacy:**  
+**Human Spirit:**  
+**Sword Specialisation:**  
+**Mace Specialisation:**  
+**Perception:** Passive Perception increased by +2.  
+
 # Dwarf  
+
+## Racials
+**Gun Specialisation:**  
+**Frost resistance:**  
+**Find Treasure:**  
+**Stoneform:**  
 
 # Gnome  
 
+## Racials
+**Escape Artist:**  
+**Expansive Mind:**  
+**Arcane Resistance:**  
+**Nimble:**  
+
 # Night Elf  
+
+## Racials
+**Quickness:**  
+**Wisp Spirit:**  
+**Nature Resistance:**  
+**Shadowmeld:**  
 
 # High Elf  
 
+## Racials
+**Quickness:**  
+**Arcane Affinity:**  
+**Arcane Resistance:**  
+**Leyline Sense:**  
+
 # Draenei  
 
+## Racials
+**Gift of the Naaru:**  
+**Unbroken:**  
+**Heroic Presence:**  
+**Shadow Resistance:**
+
 # Worgen  
+## Racials
+**Two Forms:**
+**Sword Specialisation:**  
+**Dagger Specialisation:**  
+**Perception:** Passive Perception increased by +2.  
+**Tenacity:**  
 
 # Orc  
 *“Lok'tar ogar!”*  
@@ -26,7 +69,8 @@ After conquering Draenor, the Horde invaded the world of Azeroth through the Dar
 **Size:** Medium  
 **Speed:** Base walking speed is 30ft.  
 **Low-light Vision:** Orcs have superior vision in dark and dim conditions. Orcs can see in poor light conditions within 60 feet as it was a bright day. Orcs retain the ability to distinguish color under these conditions.  
-**Menacing:** Orcs gain natural proficiency in Intimidation and may use Strength in Intimidation checks instead of Charisma.
+**Menacing:** Orcs gain natural proficiency in Intimidation and may use Strength in Intimidation checks instead of Charisma.  
+**Favored classes:** _Warrior_, _Shaman_ and _Hunter_.  
 
 ## Racials
 **Hardiness:** Orcs have an advantage on their STA and AGI saving throws.  
@@ -35,8 +79,19 @@ After conquering Draenor, the Horde invaded the world of Azeroth through the Dar
 **Blood Fury:** The orc may rage only once per day. For five turns the orc gets +5 to their attack rolls, but decreases their AC by 3 and reduces all healing received by 25%.  
 
 ## Available classes
+- Warrior
+- Rogue
+- Shaman
+- Hunter
+- Warlock
 
 # Troll  
+
+## Racials
+**Regeneration:**  
+**Beast Slaying:**  
+**Bow Specialisation:**  
+**Da Voodoo Shuffle:**
 
 # Tauren  
 
