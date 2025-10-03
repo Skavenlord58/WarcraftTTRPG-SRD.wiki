@@ -11,7 +11,7 @@
 
 ## Racials
 **Gun Specialisation:** Dwarves have increased proficiency with guns (+1 to attack rolls per 10 character levels).  
-**Frost Resistance:** Dwarves have advantage against frost damage and on saves against freezing solid.  
+**Frost Resistance:** Dwarves take 25% less frost damage and gain advantage on saves against freezing solid.  
 **Curse of Flesh:** Dwarves have resistance to poison and petrification.
 **Find Treasure:** Dwarves have heightened senses about nearby treasure. They automatically succeed any Perception checks when detecting hidden treasures.  
 
@@ -32,17 +32,17 @@ _Dark Iron_:
 # Gnome  
 
 ## Racials
-**Escape Artist:**  
-**Expansive Mind:**  
-**Arcane Resistance:**  
-**Nimble:**  
+**Escape Artist:** Gnomes have advantage on all saving throws to escape grapples, bonds, roots and other movement-restricting abilities.
+**Expansive Mind:** Gnomes have an increased mana pool as if their level was higher by 2.  
+**Arcane Resistance:** Gnomes take 25% less damage from arcane damage.    
+**Nimble:** Gnomes gain a +1 bonus on attack rolls against creatures bigger than them and give a -2 penalty on grapple checks against them.  
 
 # Night Elf  
 
 ## Racials
 **Quickness:**  
 **Wisp Spirit:**  
-**Nature Resistance:**  
+**Nature Resistance:** Night elves take 25% less damage from nature damage.  
 **Shadowmeld:**  
 
 # High Elf  
@@ -50,7 +50,7 @@ _Dark Iron_:
 ## Racials
 **Quickness:**  
 **Arcane Affinity:**  
-**Arcane Resistance:**  
+**Arcane Resistance:** High elves take 25% less damage from arcane damage.  
 **Leyline Sense:**  
 
 # Draenei  
@@ -59,7 +59,7 @@ _Dark Iron_:
 **Gift of the Naaru:**  
 **Unbroken:**  
 **Heroic Presence:**  
-**Shadow Resistance:**
+**Shadow Resistance:** Draenei take 25% less damage from shadow damage.
 
 # Worgen  
 ## Racials
@@ -113,7 +113,7 @@ After conquering Draenor, the Horde invaded the world of Azeroth through the Dar
 **Endurance:**
 **Cultivation:** +1 to Knowledge: Nature checks.  
 **Friend of the Nature:** +1 to Animal Handling checks.  
-**Nature Resistance:**  
+**Nature Resistance:** Tauren take 25% less damage from nature damage.  
 **War Stomp:**  
 
 # Goblin  
@@ -126,7 +126,7 @@ After conquering Draenor, the Horde invaded the world of Azeroth through the Dar
 # Forsaken
   
 ## Racials
-**Shadow Resistance:**  
+**Shadow Resistance:** Forsaken take 25% less damage from shadow damage.  
 **Cannibalize:**  
 **Underwater Breathing:** Forsaken don't need to breathe under water.  
 **Will of the Forsaken:**  
@@ -134,8 +134,8 @@ After conquering Draenor, the Horde invaded the world of Azeroth through the Dar
 # Blood Elf  
 
 ## Racials
-**Arcane Affinity:**  
-**Arcane Resistance:**    
+**Arcane Affinity:** Blood elves deal 25% more damage with arcane spells.  
+**Arcane Resistance:** Blood elves take 25% less damage from arcane damage.    
 **Arcane Accuity:**  
 **Arcane Torrent:**  
 
