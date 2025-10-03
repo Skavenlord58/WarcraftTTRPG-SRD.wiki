@@ -36,22 +36,26 @@ Usually all Alliance races speak fluent Common and crude Orcish and Horde races 
 **Table: Race and Ability Score Modifiers**
 
 | Race | **Strength** | **Agility** | **Stamina** | **Intellect** | **Spirit** | **Charisma** |
-| ----- | :---: | :---: | :---: | :---: | :---: | :---: |
-|Human| +1 | 0 | +1 | +1 | +1 | +1 |
-|Dwarf| Wildhammer +1<br>Dark Iron +2 | +0 | +2 | 0 | +1 | 0 |
-|Gnome| -1 | +2 | +1 | +2 | +1 | 0 |
-|Night Elf| 0 | +2 | 0 | 0 | +1 | +1 |
-|High Elf| 0 | +2 | 0 | +2 | 0 | +2 |
-|Draenei| +2 | 0 | 0 | +1 | +1 | 0 |
-|Worgen| +1 | +2 | +1 | 0 | 0 | 0 |
-|Orc| +2 | +1 | +1 | +1 | +1 | +1 |
-|Troll| Darkspear +1<br>Zandalari +2 | Darkspear +1<br>Farraki +2 | +1 | -1<br>Darkspear +1 | +1 | +1 |
-|Tauren| +2 | -1 | +1 | +1 | +1 | +2 |
-|Goblin| -1 | +2 | 0 | +2 | 0 | +1 |
-|Forsaken| +1 | +1 | +1 | 0 | +1 | 0 |
-|Blood Elf| 0 | +2 | 0 | +2 | 0 | +2 |
-|Pandaren| +2 | -1 | +2 | 0 | +1 | +2 |
-|Naga| 0 | +2 | 0 | +2 | +2 | -1 |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+|Human| 0 | 0 | 0 | 0 | 0 | 0 |
+|Dwarf| 0 | 0 | 0 | 0 | 0 | 0 |
+|Dwarf<br>(Wildhammer)|  0 | 0 | 0 | 0 | 0 | 0 |
+|Dwarf<br>(Dark Iron)| 0 | 0 | 0 | 0 | 0 | 0 |
+|Gnome| 0 | 0 | 0 | 0 | 0 | 0 |
+|Night Elf| 0 | 0 | 0 | 0 | 0 | 0 |
+|High Elf| 0 | 0 | 0 | 0 | 0 | 0 |
+|Draenei| 0 | 0 | 0 | 0 | 0 | 0 |
+|Worgen| 0 | 0 | 0 | 0 | 0 | 0 |
+|Orc| 0 | 0 | 0 | 0 | 0 | 0 |
+|Troll<br>(Darkspear)| 0 | 0 | 0 | 0 | 0 | 0 |
+|Troll<br>(Farraki)| 0 | 0 | 0 | 0 | 0 | 0 |
+|Troll<br>(Zandalari)| 0 | 0 | 0 | 0 | 0 | 0 |
+|Tauren| 0 | 0 | 0 | 0 | 0 | 0 |
+|Goblin| 0 | 0 | 0 | 0 | 0 | 0 |
+|Forsaken| 0 | 0 | 0 | 0 | 0 | 0 |
+|Blood Elf| 0 | 0 | 0 | 0 | 0 | 0 |
+|Pandaren| 0 | 0 | 0 | 0 | 0 | 0 |
+|Naga| 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## 4) Choose a Class
 A character’s class represents a profession, such as warrior or mage.  
@@ -61,6 +65,14 @@ As the character gains experience points (EXP) for defeating monsters, he goes u
 If your character is a spellcaster that prepares spells (such as a mage) you will need to determine the spells your character starts with.  
 Consult your GM to determine this list.
 
+Apply class modifiers with the table below
+| Class | **Strength** | **Agility** | **Stamina** | **Intellect** | **Spirit** | **Charisma** |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+|Human| 0 | 0 | 0 | 0 | 0 | 0 |
+|Human| 0 | 0 | 0 | 0 | 0 | 0 |
+|Human| 0 | 0 | 0 | 0 | 0 | 0 |
+|Human| 0 | 0 | 0 | 0 | 0 | 0 |
+|Human| 0 | 0 | 0 | 0 | 0 | 0 |
 ## 5) Determine Starting Hit Points and Mana Pool
 A character starts with maximum hit points at 1st level (the maximum number on its Hit Die) or if its first Hit Die roll is for a character class level.
 
