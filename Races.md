@@ -54,6 +54,14 @@ _Dark Iron_:
 **Arcane Resistance:** Gnomes take 25% less damage from arcane damage.    
 **Nimble:** Gnomes gain a +1 bonus on attack rolls against creatures bigger than them and give a -2 penalty on grapple checks against them.  
 
+## Available classes
+- [Mage](https://github.com/Skavenlord58/WarcraftTTRPG-SRD/wiki/Core-Classes#mage)
+- [Priest](https://github.com/Skavenlord58/WarcraftTTRPG-SRD/wiki/Core-Classes#priest)
+- [Rogue](https://github.com/Skavenlord58/WarcraftTTRPG-SRD/wiki/Core-Classes#rogue)
+- [Tinker](https://github.com/Skavenlord58/WarcraftTTRPG-SRD/wiki/Core-Classes#tinker)
+- [Warlock](https://github.com/Skavenlord58/WarcraftTTRPG-SRD/wiki/Core-Classes#warlock)
+- [Warrior](https://github.com/Skavenlord58/WarcraftTTRPG-SRD/wiki/Core-Classes#warrior)
+
 # Night Elf  
 
 ## Racials
