@@ -30,9 +30,9 @@ After conquering Draenor, the Horde invaded the world of Azeroth through the Dar
 
 ## Racials
 **Hardiness:** Orcs have an advantage on their STA and AGI saving throws.  
-**Axe Specialisation:**  
-**Command:**  
-**Blood Fury:**  
+**Axe Specialisation:** Orcs have increased proficiency with 1H and 2H axes (+1 to attack rolls per 10 character levels).   
+**Command:** Orcs have +2 racial bonus on Handle Animal checks and their pets have +2 on attack rolls.   
+**Blood Fury:** The orc may rage only once per day. For five turns the orc gets +5 to their attack rolls, but decreases their AC by 3 and reduces all healing received by 25%.  
 
 ## Available classes
 
