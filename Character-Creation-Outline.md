@@ -131,8 +131,14 @@ If you are creating a character or creature at a level other than 1st you should
 
 Table: Starting Wealth by Level
 | Level | Wealth |
-| ----- | ------ |
-|WIP|WIP|
+| -----: | ------: |
+| 1 - 9 |0g 8s 30c|
+|10 - 19|0g 10s 60c|
+|20 - 29|1g 45s 15c|
+|30 - 39|15g 10s 30c|
+|40 - 49|40g 70s 50c|
+|50 - 59|90g 20s 80c|
+|60     |150g 0s 0c|
 
 ## 7) Determine Saving Throws, Initiative, and Attack Values
 Determine all of the character’s other mechanical details, such as his or her saving throws, initiative modifier, and attack values. All of these numbers are determined by the decisions made in previous steps, usually determined by your class choice.
