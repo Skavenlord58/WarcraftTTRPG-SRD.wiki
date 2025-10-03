@@ -15,16 +15,16 @@
 **Curse of Flesh:** Dwarves have resistance to poison and petrification.
 **Find Treasure:** Dwarves have heightened senses about nearby treasure. They automatically succeed any Perception checks when detecting hidden treasures.  
 
-_Wildhammer_:
+_Wildhammer_:  
 **Bravery:** Wildhammer Dwarves have advantage on all saves against fear.  
 **Mountain Born:** Wildhammer Dwarves are acclimated to high altitude and naturally adapted to cold weather when exploring in the wilds.  
 **Stoneform:** Once per short rest, dwarves can focus themselves to occasionally shrug off injury. When they take damage, they can use their reaction to roll a d12, adding their Stamina modifier to the number rolled, and reduce the damage by that total. If the damage exceeds any ongoing bleed damage they take, they can end the effect as well.  
 
-_Bronzebeard_:
+_Bronzebeard_:  
 **Stonecunning:** Whenever you make an Intellect (History) check or Mining checks related to stonework and minerals, you are considered both proficient and as if having Expertise in either History or Mining (choose one).  
 **Stoneform:** Once per short rest, dwarves can focus themselves to occasionally shrug off injury. When they take damage, they can use their reaction to roll a d12, adding their Stamina modifier to the number rolled, and reduce the damage by that total. If the damage exceeds any ongoing bleed damage they take, they can end the effect as well. 
 
-_Dark Iron_:
+_Dark Iron_:  
 **Fire Lord's Favor:** Dark Iron Dwarves are immune to fire damage.  
 **Burning Heart:** Dark Iron Dwarves can cast the Spark cantrip, even when not a magic user.
 **Dungeon Delver:** When underground, Dark Iron Dwarves have their movement speed modified to 60ft.  
