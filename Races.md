@@ -24,7 +24,7 @@ After conquering Draenor, the Horde invaded the world of Azeroth through the Dar
 **Age:** Orcs mature and age a little faster than humans, reaching adulthood around the age of 20 and rarely live up to be 100 years old.  
 **Affliation:** Horde  
 **Size:** Medium  
-**Speed:** Base walking speed is 30ft.
+**Speed:** Base walking speed is 30ft.  
 **Low-light Vision:** Orcs have superior vision in dark and dim conditions. Orcs can see in poor light conditions within 60 feet as it was a bright day. Orcs retain the ability to distinguish color under these conditions.  
 **Menacing:** Orcs gain natural proficiency in Intimidation and may use Strength in Intimidation checks instead of Charisma.
 
