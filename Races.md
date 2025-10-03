@@ -7,6 +7,15 @@
 **Mace Specialisation:** Humans have increased proficiency with 1H and 2H maces (+1 to attack rolls per 10 character levels).  
 **Perception:** Passive Perception increased by +2.  
 
+## Available classes
+- [Hunter](https://github.com/Skavenlord58/WarcraftTTRPG-SRD/wiki/Core-Classes#hunter)
+- [Mage](https://github.com/Skavenlord58/WarcraftTTRPG-SRD/wiki/Core-Classes#mage)
+- [Paladin](https://github.com/Skavenlord58/WarcraftTTRPG-SRD/wiki/Core-Classes#paladin)
+- [Priest](https://github.com/Skavenlord58/WarcraftTTRPG-SRD/wiki/Core-Classes#priest)
+- [Rogue](https://github.com/Skavenlord58/WarcraftTTRPG-SRD/wiki/Core-Classes#rogue)
+- [Warlock](https://github.com/Skavenlord58/WarcraftTTRPG-SRD/wiki/Core-Classes#warlock)
+- [Warrior](https://github.com/Skavenlord58/WarcraftTTRPG-SRD/wiki/Core-Classes#warrior)
+
 # Dwarf  
 
 ## Racials
@@ -30,6 +39,13 @@ _Dark Iron_:
 **Burning Heart:** Dark Iron Dwarves can cast the Spark cantrip, even when not a magic user.  
 **Dungeon Delver:** When underground, Dark Iron Dwarves have their movement speed modified to 40ft.  
 
+## Available classes
+- [Hunter](https://github.com/Skavenlord58/WarcraftTTRPG-SRD/wiki/Core-Classes#hunter)
+- [Paladin](https://github.com/Skavenlord58/WarcraftTTRPG-SRD/wiki/Core-Classes#paladin)
+- [Priest](https://github.com/Skavenlord58/WarcraftTTRPG-SRD/wiki/Core-Classes#priest)
+- [Rogue](https://github.com/Skavenlord58/WarcraftTTRPG-SRD/wiki/Core-Classes#rogue)
+- [Warrior](https://github.com/Skavenlord58/WarcraftTTRPG-SRD/wiki/Core-Classes#warrior)
+
 # Gnome  
 
 ## Racials
@@ -46,6 +62,13 @@ _Dark Iron_:
 **Nature Resistance:** Night elves take 25% less damage from nature damage.  
 **Shadowmeld:** When night elves are in dim or dark light, they gain advantage on AGI (Stealth) checks.    
 
+## Available classes
+- [Druid](https://github.com/Skavenlord58/WarcraftTTRPG-SRD/wiki/Core-Classes#druid)
+- [Hunter](https://github.com/Skavenlord58/WarcraftTTRPG-SRD/wiki/Core-Classes#hunter)
+- [Priest](https://github.com/Skavenlord58/WarcraftTTRPG-SRD/wiki/Core-Classes#priest)
+- [Rogue](https://github.com/Skavenlord58/WarcraftTTRPG-SRD/wiki/Core-Classes#rogue)
+- [Warrior](https://github.com/Skavenlord58/WarcraftTTRPG-SRD/wiki/Core-Classes#warrior)
+
 # High Elf  
 
 ## Racials
@@ -53,6 +76,12 @@ _Dark Iron_:
 **Arcane Affinity:** High-elves deal 25% more damage with arcane spells.  
 **Arcane Resistance:** High-elves take 25% less damage from arcane damage.  
 **Leyline Sense:** High-elves have heightened senses of everything arcane. High-elves can cast the "Detect Magic" cantrip, even when it's not learned and have advantage on all Knowledge (Arcana) checks. Also high-elves have increased combat Mana per Turn by 1 when close to a leyline. 
+
+## Available classes
+- [Hunter](https://github.com/Skavenlord58/WarcraftTTRPG-SRD/wiki/Core-Classes#hunter)
+- [Mage](https://github.com/Skavenlord58/WarcraftTTRPG-SRD/wiki/Core-Classes#mage)
+- [Paladin](https://github.com/Skavenlord58/WarcraftTTRPG-SRD/wiki/Core-Classes#paladin)
+- [Warrior](https://github.com/Skavenlord58/WarcraftTTRPG-SRD/wiki/Core-Classes#warrior)
 
 # Draenei  
 
