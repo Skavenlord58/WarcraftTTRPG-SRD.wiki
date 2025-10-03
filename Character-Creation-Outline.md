@@ -37,25 +37,25 @@ Usually all Alliance races speak fluent Common and crude Orcish and Horde races 
 
 | Race | **Strength** | **Agility** | **Stamina** | **Intellect** | **Spirit** | **Charisma** |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-|Human| 0 | 0 | 0 | 0 | 0 | 0 |
-|Dwarf| 0 | 0 | 0 | 0 | 0 | 0 |
-|Dwarf (Wildhammer)|  0 | 0 | 0 | 0 | 0 | 0 |
-|Dwarf (Dark Iron)| 0 | 0 | 0 | 0 | 0 | 0 |
-|Gnome| 0 | 0 | 0 | 0 | 0 | 0 |
-|Night Elf| 0 | 0 | 0 | 0 | 0 | 0 |
-|High Elf| 0 | 0 | 0 | 0 | 0 | 0 |
-|Draenei| 0 | 0 | 0 | 0 | 0 | 0 |
-|Worgen| 0 | 0 | 0 | 0 | 0 | 0 |
-|Orc| 0 | 0 | 0 | 0 | 0 | 0 |
-|Troll (Darkspear)| 0 | 0 | 0 | 0 | 0 | 0 |
-|Troll (Farraki)| 0 | 0 | 0 | 0 | 0 | 0 |
-|Troll (Zandalari)| 0 | 0 | 0 | 0 | 0 | 0 |
-|Tauren| 0 | 0 | 0 | 0 | 0 | 0 |
-|Goblin| 0 | 0 | 0 | 0 | 0 | 0 |
-|Forsaken| 0 | 0 | 0 | 0 | 0 | 0 |
-|Blood Elf| 0 | 0 | 0 | 0 | 0 | 0 |
-|Pandaren| 0 | 0 | 0 | 0 | 0 | 0 |
-|Naga| 0 | 0 | 0 | 0 | 0 | 0 |
+|[Human](Races#Human)| 0 | 0 | 0 | 0 | 0 | 0 |
+|[Dwarf](Races#Dwarf)| 0 | 0 | 0 | 0 | 0 | 0 |
+|[Dwarf](Races#Dwarf) (Wildhammer)|  0 | 0 | 0 | 0 | 0 | 0 |
+|[Dwarf](Races#Dwarf) (Dark Iron)| 0 | 0 | 0 | 0 | 0 | 0 |
+|[Gnome](Races#Gnome)| 0 | 0 | 0 | 0 | 0 | 0 |
+|[Night Elf](Races#Night-Elf)| 0 | 0 | 0 | 0 | 0 | 0 |
+|[High Elf](Races#High-Elf)| 0 | 0 | 0 | 0 | 0 | 0 |
+|[Draenei](Races#Draenei)| 0 | 0 | 0 | 0 | 0 | 0 |
+|[Worgen](Races#Worgen)| 0 | 0 | 0 | 0 | 0 | 0 |
+|[Orc](Races#Orc)| 0 | 0 | 0 | 0 | 0 | 0 |
+|[Troll](Races#Troll) (Darkspear)| 0 | 0 | 0 | 0 | 0 | 0 |
+|[Troll](Races#Troll) (Farraki)| 0 | 0 | 0 | 0 | 0 | 0 |
+|[Troll](Races#Troll) (Zandalari)| 0 | 0 | 0 | 0 | 0 | 0 |
+|[Tauren](Races#Tauren)| 0 | 0 | 0 | 0 | 0 | 0 |
+|[Goblin](Races#Goblin)| 0 | 0 | 0 | 0 | 0 | 0 |
+|[Forsaken](Races#Forsaken)| 0 | 0 | 0 | 0 | 0 | 0 |
+|[Blood Elf](Races#Blood-Elf)| 0 | 0 | 0 | 0 | 0 | 0 |
+|[Pandaren](Races#Pandaren)| 0 | 0 | 0 | 0 | 0 | 0 |
+|[Naga](Races#Naga)| 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## 4) Choose a Class
 A character’s class represents a profession, such as warrior or mage.  
