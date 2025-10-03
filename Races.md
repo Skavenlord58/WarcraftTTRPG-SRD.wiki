@@ -28,7 +28,7 @@ _Bronzebeard_:
 _Dark Iron_:  
 **Fire Lord's Favor:** Dark Iron Dwarves are immune to fire damage.  
 **Burning Heart:** Dark Iron Dwarves can cast the Spark cantrip, even when not a magic user.  
-**Dungeon Delver:** When underground, Dark Iron Dwarves have their movement speed modified to 60ft.  
+**Dungeon Delver:** When underground, Dark Iron Dwarves have their movement speed modified to 40ft.  
 
 # Gnome  
 
@@ -42,7 +42,7 @@ _Dark Iron_:
 
 ## Racials
 **Quickness:** Night elves gain advantage on all AGI checks.  
-**Wisp Spirit:** When fighting outside in the nature, their base speed increases to 75ft.  
+**Wisp Spirit:** When fighting outside in the nature, their base speed increases to 45ft.  
 **Nature Resistance:** Night elves take 25% less damage from nature damage.  
 **Shadowmeld:** When night elves are in dim or dark light, they gain advantage on AGI (Stealth) checks.    
 
