@@ -130,7 +130,7 @@ _Farraki:_
 # Tauren  
 
 ## Racials
-**Endurance:** Tauren gain 1 bonus hit point for every their level.
+**Endurance:** Tauren gain 1 bonus hit point for every their level.  
 **Cultivation:** Tauren gain a +1 bonus to Knowledge (Nature) checks.  
 **Friend of the Nature:** +1 to Animal Handling checks.  
 **Nature Resistance:** Tauren take 25% less damage from nature damage.  
@@ -138,10 +138,10 @@ _Farraki:_
 
 # Goblin  
 ## Racials
-**Time Is Money, Friend!**: +2 to Initiative, will gain Initiative on draws.
+**Time Is Money, Friend!**: +2 to Initiative, will gain Initiative on draws.  
 **Best Deals Anywhere!**: Anything you purchase costs 10% less, and anything you sell grants you 10% more of its value. Increases Charisma by 2 when bartering.  
 **Better Living Through Chemistry**: Potions have increased effects on Goblins. Beneficial potions brewed by Goblin alchemists have double duration.  
-**Utility Belt On, At All Times:** Goblins have proficiency with Engineering Tools, Alchemist's Kit and advantage on any Intellect checks related to magical items, technological devices and alchemical objects.
+**Utility Belt On, At All Times:** Goblins have proficiency with Engineering Tools, Alchemist's Kit and advantage on any Intellect checks related to magical items, technological devices and alchemical objects.  
 
 # Forsaken
   
