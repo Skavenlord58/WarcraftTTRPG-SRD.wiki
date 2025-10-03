@@ -91,6 +91,14 @@ _Dark Iron_:
 **Heroic Presence:** All allies within 30ft of the Draenei have a +1 bonus to attack rolls. This effect does not stack.  
 **Shadow Resistance:** Draenei take 25% less damage from shadow damage.
 
+## Available classes
+- [Hunter](https://github.com/Skavenlord58/WarcraftTTRPG-SRD/wiki/Core-Classes#hunter)
+- [Mage](https://github.com/Skavenlord58/WarcraftTTRPG-SRD/wiki/Core-Classes#mage)
+- [Paladin](https://github.com/Skavenlord58/WarcraftTTRPG-SRD/wiki/Core-Classes#paladin)
+- [Priest](https://github.com/Skavenlord58/WarcraftTTRPG-SRD/wiki/Core-Classes#priest)
+- [Shaman](https://github.com/Skavenlord58/WarcraftTTRPG-SRD/wiki/Core-Classes#shaman)
+- [Warrior](https://github.com/Skavenlord58/WarcraftTTRPG-SRD/wiki/Core-Classes#warrior)
+
 # Worgen  
 
 ## Racials
@@ -100,6 +108,15 @@ _Dark Iron_:
 **Dagger Specialisation:** Worgen have increased proficiency with daggers (+1 to attack rolls per 10 character levels).  
 **Perception:** Passive Perception increased by +2.  
 **Aberration:** Worgen have natural resistance against poisons and curses, and take 25% less shadow damage.   
+
+## Available classes
+- [Druid](https://github.com/Skavenlord58/WarcraftTTRPG-SRD/wiki/Core-Classes#druid)
+- [Hunter](https://github.com/Skavenlord58/WarcraftTTRPG-SRD/wiki/Core-Classes#hunter)
+- [Mage](https://github.com/Skavenlord58/WarcraftTTRPG-SRD/wiki/Core-Classes#mage)
+- [Priest](https://github.com/Skavenlord58/WarcraftTTRPG-SRD/wiki/Core-Classes#priest)
+- [Rogue](https://github.com/Skavenlord58/WarcraftTTRPG-SRD/wiki/Core-Classes#rogue)
+- [Warlock](https://github.com/Skavenlord58/WarcraftTTRPG-SRD/wiki/Core-Classes#warlock)
+- [Warrior](https://github.com/Skavenlord58/WarcraftTTRPG-SRD/wiki/Core-Classes#warrior)
 
 # Orc  
 *“Lok'tar ogar!”*  
@@ -125,11 +142,11 @@ After conquering Draenor, the Horde invaded the world of Azeroth through the Dar
 **Blood Fury:** The orc may rage only once per day. For five turns the orc gets +5 to their attack rolls, but decreases their AC by 3 and reduces all healing received by 25%.  
 
 ## Available classes
-- Warrior
-- Rogue
-- Shaman
-- Hunter
-- Warlock
+- [Hunter](https://github.com/Skavenlord58/WarcraftTTRPG-SRD/wiki/Core-Classes#hunter)
+- [Rogue](https://github.com/Skavenlord58/WarcraftTTRPG-SRD/wiki/Core-Classes#rogue)
+- [Shaman](https://github.com/Skavenlord58/WarcraftTTRPG-SRD/wiki/Core-Classes#shaman)
+- [Warlock](https://github.com/Skavenlord58/WarcraftTTRPG-SRD/wiki/Core-Classes#warlock)
+- [Warrior](https://github.com/Skavenlord58/WarcraftTTRPG-SRD/wiki/Core-Classes#warrior)
 
 # Troll  
 
@@ -156,6 +173,15 @@ _Farraki:_
 **Troll Frenzy:** When hurt (not at maximum health), the Farraki Trolls gain +1 bonus to Initiative and gain advantage on all combat saves.  
 **Da Sand Mojo:** Farraki Trolls are not slowed by moving in sand and are not affected by hot temperature or any harsh conditions related to the desert climate.
 
+## Available classes
+- [Druid](https://github.com/Skavenlord58/WarcraftTTRPG-SRD/wiki/Core-Classes#druid)
+- [Hunter](https://github.com/Skavenlord58/WarcraftTTRPG-SRD/wiki/Core-Classes#hunter)
+- [Mage](https://github.com/Skavenlord58/WarcraftTTRPG-SRD/wiki/Core-Classes#mage)
+- [Priest](https://github.com/Skavenlord58/WarcraftTTRPG-SRD/wiki/Core-Classes#priest)
+- [Rogue](https://github.com/Skavenlord58/WarcraftTTRPG-SRD/wiki/Core-Classes#rogue)
+- [Shaman](https://github.com/Skavenlord58/WarcraftTTRPG-SRD/wiki/Core-Classes#shaman)
+- [Warrior](https://github.com/Skavenlord58/WarcraftTTRPG-SRD/wiki/Core-Classes#warrior)
+
 # Tauren  
 
 ## Racials
@@ -165,12 +191,27 @@ _Farraki:_
 **Nature Resistance:** Tauren take 25% less damage from nature damage.  
 **War Stomp:** Once per short rest, the Tauren can use the _War Stomp_ ability to deal (1d6 + STR mod) damage to any melee target, structure or ground. If ground is targeted, the ground withing 10ft of origin becomes difficult terrain. Every creature in the range must make a DC 15 AGI saving throw, when failed, the creature is knocked prone and is buried in the rubble, requiring a DC 15 STR (Athletics) check as an action to escape.  
 
+## Available classes
+- [Druid](https://github.com/Skavenlord58/WarcraftTTRPG-SRD/wiki/Core-Classes#druid)
+- [Paladin](https://github.com/Skavenlord58/WarcraftTTRPG-SRD/wiki/Core-Classes#paladin)
+- [Priest](https://github.com/Skavenlord58/WarcraftTTRPG-SRD/wiki/Core-Classes#priest)
+- [Shaman](https://github.com/Skavenlord58/WarcraftTTRPG-SRD/wiki/Core-Classes#shaman)
+- [Warrior](https://github.com/Skavenlord58/WarcraftTTRPG-SRD/wiki/Core-Classes#warrior)
+
 # Goblin  
 ## Racials
 **Time Is Money, Friend!**: +2 to Initiative, will gain Initiative on draws.  
 **Best Deals Anywhere!**: Anything you purchase costs 10% less, and anything you sell grants you 10% more of its value. Increases Charisma by 2 when bartering.  
 **Better Living Through Chemistry**: Potions have increased effects on Goblins. Beneficial potions brewed by Goblin alchemists have double duration.  
 **Utility Belt On, At All Times:** Goblins have proficiency with Engineering Tools, Alchemist's Kit and advantage on any Intellect checks related to magical items, technological devices and alchemical objects.  
+
+## Available classes
+- [Hunter](https://github.com/Skavenlord58/WarcraftTTRPG-SRD/wiki/Core-Classes#hunter)
+- [Mage](https://github.com/Skavenlord58/WarcraftTTRPG-SRD/wiki/Core-Classes#mage)
+- [Rogue](https://github.com/Skavenlord58/WarcraftTTRPG-SRD/wiki/Core-Classes#rogue)
+- [Tinker](https://github.com/Skavenlord58/WarcraftTTRPG-SRD/wiki/Core-Classes#tinker)
+- [Warlock](https://github.com/Skavenlord58/WarcraftTTRPG-SRD/wiki/Core-Classes#warlock)
+- [Warrior](https://github.com/Skavenlord58/WarcraftTTRPG-SRD/wiki/Core-Classes#warrior)
 
 # Forsaken
   
@@ -181,6 +222,13 @@ _Farraki:_
 **Undead Nature:** Forsaken count as Undead for purposes of healing spells and are being dealt double damage from holy damage.  
 **Will of the Forsaken:** Forsaken have advantage against fear effects.  
 
+## Available classes
+- [Hunter](https://github.com/Skavenlord58/WarcraftTTRPG-SRD/wiki/Core-Classes#hunter)
+- [Mage](https://github.com/Skavenlord58/WarcraftTTRPG-SRD/wiki/Core-Classes#mage)
+- [Rogue](https://github.com/Skavenlord58/WarcraftTTRPG-SRD/wiki/Core-Classes#rogue)
+- [Warlock](https://github.com/Skavenlord58/WarcraftTTRPG-SRD/wiki/Core-Classes#warlock)
+- [Warrior](https://github.com/Skavenlord58/WarcraftTTRPG-SRD/wiki/Core-Classes#warrior)
+
 # Blood Elf  
 
 ## Racials
@@ -188,6 +236,15 @@ _Farraki:_
 **Arcane Resistance:** Blood elves take 25% less damage from arcane damage.    
 **Blood Magic:**  
 **Arcane Torrent:** Once per short rest, blood-elves can cast the _Arcane Torrent_ ability. For one turn, an invisible dome encompasses a 10-foot-radius around the caster, creating a damper for any sound traveling into or out of the area. Creatures can pass through the dome normally, but sound does not. Any spell cast, except for spells cast by the caster, in the radius will fail instantly. The caster will regain 1 mana point for every creature caught in the radius. Creatures caught by the initial wave will have to make a DC 15 SPI save, and if failed, will take 1d4 arcane damage.
+
+## Available classes
+- [Hunter](https://github.com/Skavenlord58/WarcraftTTRPG-SRD/wiki/Core-Classes#hunter)
+- [Mage](https://github.com/Skavenlord58/WarcraftTTRPG-SRD/wiki/Core-Classes#mage)
+- [Paladin](https://github.com/Skavenlord58/WarcraftTTRPG-SRD/wiki/Core-Classes#paladin)
+- [Priest](https://github.com/Skavenlord58/WarcraftTTRPG-SRD/wiki/Core-Classes#priest)
+- [Rogue](https://github.com/Skavenlord58/WarcraftTTRPG-SRD/wiki/Core-Classes#rogue)
+- [Warlock](https://github.com/Skavenlord58/WarcraftTTRPG-SRD/wiki/Core-Classes#warlock)
+- [Warrior](https://github.com/Skavenlord58/WarcraftTTRPG-SRD/wiki/Core-Classes#warrior)
 
 # Pandaren  
 
