@@ -12,7 +12,7 @@
 ## Racials
 **Gun Specialisation:** Dwarves have increased proficiency with guns (+1 to attack rolls per 10 character levels).  
 **Frost Resistance:** Dwarves take 25% less frost damage and gain advantage on saves against freezing solid.  
-**Curse of Flesh:** Dwarves have resistance to poison and petrification.
+**Curse of Flesh:** Dwarves have resistance to poison and petrification.  
 **Find Treasure:** Dwarves have heightened senses about nearby treasure. They automatically succeed any Perception checks when detecting hidden treasures.  
 
 _Wildhammer_:  
@@ -26,13 +26,13 @@ _Bronzebeard_:
 
 _Dark Iron_:  
 **Fire Lord's Favor:** Dark Iron Dwarves are immune to fire damage.  
-**Burning Heart:** Dark Iron Dwarves can cast the Spark cantrip, even when not a magic user.
+**Burning Heart:** Dark Iron Dwarves can cast the Spark cantrip, even when not a magic user.  
 **Dungeon Delver:** When underground, Dark Iron Dwarves have their movement speed modified to 60ft.  
 
 # Gnome  
 
 ## Racials
-**Escape Artist:** Gnomes have advantage on all saving throws to escape grapples, bonds, roots and other movement-restricting abilities.
+**Escape Artist:** Gnomes have advantage on all saving throws to escape grapples, bonds, roots and other movement-restricting abilities.  
 **Expansive Mind:** Gnomes have an increased mana pool as if their level was higher by 2.  
 **Arcane Resistance:** Gnomes take 25% less damage from arcane damage.    
 **Nimble:** Gnomes gain a +1 bonus on attack rolls against creatures bigger than them and give a -2 penalty on grapple checks against them.  
