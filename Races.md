@@ -1,13 +1,13 @@
 # Human 
 
 ## Traits
-**Age:** Humans mature and age the same real-life humans, reaching full adulthood around the age of 25 and usually live up to 80 years old.  
+**Age:** Humans mature and age the same as real-life humans, reaching full adulthood around the age of 25 and usually live up to 80 years old.  
 **Affliation:** Alliance  
 **Size:** Medium  
 **Speed:** Base walking speed is 30ft.  
 **Skillful:** Humans gain natural proficiency in any profession they pick (except Alchemy and Engineering), requiring 5 SP less to unlock the next pattern.
 **Linguistically Diverse:** Humans have their distinct dialects, when a Human is speaking, another Human can precisely say from which part of Azeroth the speaker is.
-**Languages:** Humans can natively speak Common with a dialect from their homeland, crude Orcish and one extra language of their choice. Humans learn the languages of other people they deal with and are fast learners. Humans typically borrow words into Common from other languages, and can sprinkle them in their speech, such as dwarven military and geological names and phrases, orcish curses, gnomish technical terms, elven musical expressions and gilnean "fancy" synonyms for everyday objects.
+**Languages:** Humans can natively speak Common with a dialect from their homeland, crude Orcish and one extra language of their choice. Humans learn the languages of other people they deal with and are fast learners. Humans typically borrow words into Common from other languages, and can sprinkle them in their speech, such as dwarven military and geological names and phrases, orcish curses, gnomish technical terms, elven musical expressions or gilnean "fancy" synonyms for everyday objects and many more.
 **Favored classes:** _Warrior_, _Paladin_ and _Hunter_.  
 
 ## Racials
@@ -27,6 +27,13 @@
 - [Warrior](https://github.com/Skavenlord58/WarcraftTTRPG-SRD/wiki/Core-Classes#warrior)
 
 # Dwarf  
+## Traits
+**Age:** Dwarves age the same as humans, but they're considered young until they reach the age of 40. On average, they live up to 450 years old.   
+**Affliation:** Alliance  
+**Size:** Medium  
+**Speed:** Base walking speed is 25ft.  
+**Darkvision:** Dwarves have superior vision in dark and dim conditions. Dwarves can see in poor light conditions within 75 feet as it was a bright day. Dwarves retain the ability to distinguish color under these conditions. In complete darkness, dwarves can see within 30ft as it was a dim light, but the ability to distinguish color under these conditions.
+**Natural Armor:** Dwarves skin is as tough as cured leather. Their base unarmored AC is equal to 12 + AGI mod. If a piece of armor would leave the Dwarf with lower AC, the   
 
 ## Racials
 _All Dwarves_:  
