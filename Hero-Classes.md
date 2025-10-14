@@ -2,12 +2,12 @@
 Hero Classes are advanced character options that represent a character's evolution beyond their base class. Unlike standard classes (like Warrior, Mage or Rogue), Hero Classes are not available at level 1.  
 Instead, they require a character to meet specific prerequisites - such as their level, their choice of specialization and talents, and/or their roleplay decisions - before they can be chosen.
 
-They are designed to:
+**They are designed to:**
 - Reward roleplay and story progression
 - Offer powerful and thematic abilities
 - Represent elite training or legendary archetypes
 
-To take levels in a Hero Class, a character must:
+**To take levels in a Hero Class, a character must:**
 - Meet Prerequisites:
     - These vary by class and often include:
         - Minimum player level
@@ -26,7 +26,7 @@ To take levels in a Hero Class, a character must:
         - Special powers tied to lore (e.g., death/undead/shadow magic, techniques, divine blessings)
         - Access to rare or forbidden knowledge (i.e. bonuses to Knowledge skills regarding specific topics)
 
-Hero Classes are perfect for players who want to:
+**Hero Classes are perfect for players who want to:**
 - Customize their character's story arc
 - Gain access to specialized abilities
 - Reflect their character’s legacy in the world
