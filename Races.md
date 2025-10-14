@@ -5,9 +5,9 @@
 **Affliation:** Alliance  
 **Size:** Medium  
 **Speed:** Base walking speed is 30ft.  
-**Skillful:** Humans gain natural proficiency in any profession they pick (except Alchemy and Engineering), requiring 5 SP less to unlock the next pattern.
-**Linguistically Diverse:** Humans have their distinct dialects, when a Human is speaking, another Human can precisely say from which part of Azeroth the speaker is.
-**Languages:** Humans can natively speak Common with a dialect from their homeland, crude Orcish and one extra language of their choice. Humans learn the languages of other people they deal with and are fast learners. Humans typically borrow words into Common from other languages, and can sprinkle them in their speech, such as dwarven military and geological names and phrases, orcish curses, gnomish technical terms, elven musical expressions or gilnean "fancy" synonyms for everyday objects and many more.
+**Skillful:** Humans gain natural proficiency in any profession they pick (except Alchemy and Engineering), requiring 5 SP less to unlock the next pattern.  
+**Linguistically Diverse:** Humans have their distinct dialects, when a Human is speaking, another Human can precisely say from which part of Azeroth the speaker is.  
+**Languages:** Humans can natively speak Common with a dialect from their homeland, crude Orcish and one extra language of their choice. Humans learn the languages of other people they deal with and are fast learners. Humans typically borrow words into Common from other languages, and can sprinkle them in their speech, such as dwarven military and geological names and phrases, orcish curses, gnomish technical terms, elven musical expressions or gilnean "fancy" synonyms for everyday objects and many more.  
 **Favored classes:** _Warrior_, _Paladin_ and _Hunter_.  
 
 ## Racials
