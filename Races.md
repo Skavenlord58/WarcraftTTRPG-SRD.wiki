@@ -1,5 +1,15 @@
 # Human 
 
+## Traits
+**Age:** Humans mature and age the same real-life humans, reaching full adulthood around the age of 25 and usually live up to 80 years old.  
+**Affliation:** Alliance  
+**Size:** Medium  
+**Speed:** Base walking speed is 30ft.  
+**Skillful:** Humans gain natural proficiency in any profession they pick (except Alchemy and Engineering), requiring 5 SP less to unlock the next pattern.
+**Linguistically Diverse:** Humans have their distinct dialects, when a Human is speaking, another Human can precisely say from which part of Azeroth the speaker is.
+**Languages:** Humans can natively speak Common with a dialect from their homeland, crude Orcish and one extra language of their choice. Humans learn the languages of other people they deal with and are fast learners. Humans typically borrow words into Common from other languages, and can sprinkle them in their speech, such as dwarven military and geological names and phrases, orcish curses, gnomish technical terms, elven musical expressions and gilnean "fancy" synonyms for everyday objects.
+**Favored classes:** _Warrior_, _Paladin_ and _Hunter_.  
+
 ## Racials
 **Diplomacy:** Humans gain advantage on any Charisma (Diplomacy) check.  
 **Human Spirit:** Humans may grant themselves advantage on one saving throw per short rest.  
