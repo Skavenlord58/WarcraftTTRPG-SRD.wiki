@@ -33,7 +33,8 @@
 **Size:** Medium  
 **Speed:** Base walking speed is 25ft.  
 **Darkvision:** Dwarves have superior vision in dark and dim conditions. Dwarves can see in poor light conditions within 75 feet as it was a bright day. Dwarves retain the ability to distinguish color under these conditions. In complete darkness, dwarves can see within 30ft as it was a dim light, but the ability to distinguish color under these conditions.
-**Natural Armor:** Dwarves skin is as tough as cured leather. Their base unarmored AC is equal to 12 + AGI mod. If a piece of armor would leave the Dwarf with lower AC, the   
+**Natural Armor:** Dwarves skin is as tough as cured leather. Their base unarmored AC is equal to 12 + AGI mod. If a piece of armor would leave the Dwarf with lower AC, the Dwarf will use the higher modifier.  
+**Languages:** Dwarves can speak, read and write Dwarven and Common. Dwarven is full of hard consonants and guttural sounds, so those characteristics spill over into whatever other language a dwarf might speak.  
 
 ## Racials
 _All Dwarves_:  
